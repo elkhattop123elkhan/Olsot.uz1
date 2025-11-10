@@ -1,0 +1,5 @@
+{
+  "name": "olsot.uz Job Board",
+  "description": "A job exchange platform for Tashkent, allowing users to find and post jobs. Features a bilingual interface (Uzbek/Russian) and an AI-powered chatbot for job searches.",
+  "requestFramePermissions": []
+}
